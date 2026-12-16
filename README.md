@@ -5,21 +5,34 @@
   </picture>
 </p>
 
-<h3>A few things I’ve built</h3>
+<p align="center"><img src="./assets/projects/label.svg" alt="On rotation · Selected projects"></p>
 
-<p>
-  <a href="https://github.com/Tarquished/spotify-knob"><img align="left" width="42" src="./assets/dial.svg" alt=""><strong>Spotify Knob</strong></a> &nbsp; <code>Go</code><br>
-  My keyboard dial controls Spotify’s volume and queue.
+<p align="center">
+  <a href="https://github.com/Tarquished/spotify-knob"><picture>
+    <source media="(max-width: 1279px) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/projects/spotify-knob-wide.svg">
+    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/projects/spotify-knob-wide-still.svg">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/projects/spotify-knob.svg">
+    <img src="./assets/projects/spotify-knob-still.svg" alt="Spotify Knob · Go · Control Spotify’s volume and queue with a keyboard dial."></picture></a>
+  <a href="https://github.com/Tarquished/motioner"><picture>
+    <source media="(max-width: 1279px) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/projects/motioner-wide.svg">
+    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/projects/motioner-wide-still.svg">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/projects/motioner.svg">
+    <img src="./assets/projects/motioner-still.svg" alt="Motioner · Remotion · Make short films in code with frame-accurate sound."></picture></a>
+  <a href="https://github.com/Tarquished/banjir"><picture>
+    <source media="(max-width: 1279px) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/projects/banjir-wide.svg">
+    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/projects/banjir-wide-still.svg">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/projects/banjir.svg">
+    <img src="./assets/projects/banjir-still.svg" alt="Banjir · XGBoost · Explore daily flood risk across 27 regions in West Java."></picture></a>
 </p>
 
-<p>
-  <a href="https://github.com/Tarquished/motioner"><img align="left" width="42" src="./assets/motion.svg" alt=""><strong>Motioner</strong></a> &nbsp; <code>Remotion</code><br>
-  <a href="https://github.com/Tarquished/motioner#watch-the-films">Watch six films</a> with visuals and sound made in code.
+<p align="center">
+  <a href="https://github.com/Tarquished?tab=repositories"><picture>
+    <source media="(max-width: 570px), (min-width: 768px) and (max-width: 856px)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/links/all-small.svg">
+    <img src="./assets/links/all.svg" alt="All repositories"></picture></a>
+  <a href="https://github.com/Tarquished/motioner#watch-the-films"><picture>
+    <source media="(max-width: 570px), (min-width: 768px) and (max-width: 856px)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/links/reels-small.svg">
+    <img src="./assets/links/reels.svg" alt="Watch six films"></picture></a>
+  <a href="https://discord.com/users/860673069721845760"><picture>
+    <source media="(max-width: 570px), (min-width: 768px) and (max-width: 856px)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/links/contact-small.svg">
+    <img src="./assets/links/contact.svg" alt="Discord"></picture></a>
 </p>
-
-<p>
-  <a href="https://github.com/Tarquished/banjir"><img align="left" width="42" src="./assets/map.svg" alt=""><strong>Banjir</strong></a> &nbsp; <code>XGBoost</code><br>
-  A daily flood risk map for 27 regions in West&nbsp;Java.
-</p>
-
-<p><a href="https://github.com/Tarquished?tab=repositories">All repositories</a> &nbsp;·&nbsp; <a href="https://discord.com/users/860673069721845760">Discord</a></p>
