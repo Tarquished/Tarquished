@@ -1,4 +1,9 @@
-<p><img width="100%" src="./assets/studio.svg" alt="Tarquished. A black cat wearing headphones rests a paw on a keyboard."></p>
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Tarquished/Tarquished/main/assets/studio.svg">
+    <img width="100%" src="./assets/studio-still.webp" alt="Tarquished. A black cat wearing headphones rests a paw on a keyboard.">
+  </picture>
+</p>
 
 <h3>A few things I’ve built</h3>
 
